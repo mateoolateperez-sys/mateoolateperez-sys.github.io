@@ -412,4 +412,24 @@
         padding-right: 0px;
         padding-left: 0;
     }
+    
+}@media (max-width: 768px) {
+
+    .logo img {
+        width: 120px !important;
+    }
+
+    .slider_section {
+        padding-top: 90px;
+    }
+
+    .text-bg span {
+        font-size: 28px !important;
+        line-height: 35px;
+    }
+
+    .text-bg h1 {
+        font-size: 40px !important;
+        line-height: 45px;
+    }
 }
