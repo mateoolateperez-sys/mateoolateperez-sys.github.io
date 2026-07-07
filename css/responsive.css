@@ -413,23 +413,47 @@
         padding-left: 0;
     }
     
-}@media (max-width: 768px) {
+}
+@media (max-width: 768px) {
 
-    .logo img {
-        width: 120px !important;
+    .header{
+        position: relative !important;
+        padding: 10px 15px !important;
     }
 
-    .slider_section {
-        padding-top: 90px;
+    .header-top{
+        padding-bottom: 30px !important;
+        background-position: center;
     }
 
-    .text-bg span {
+    .logo{
+        text-align: center;
+    }
+
+    .logo img{
+        width: 130px !important;
+    }
+
+    .slider_section{
+        padding-top: 20px !important;
+    }
+
+    .text-bg{
+        text-align: center;
+    }
+
+    .text-bg span{
         font-size: 28px !important;
-        line-height: 35px;
+        line-height: 32px;
     }
 
-    .text-bg h1 {
-        font-size: 40px !important;
+    .text-bg h1{
+        font-size: 45px !important;
         line-height: 45px;
+        padding-top: 10px;
+    }
+
+    .text-bg p{
+        font-size: 18px;
     }
 }
