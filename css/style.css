@@ -1118,9 +1118,11 @@ ul.social_icon li a:hover {
 }
 .header-top {
      background: url(../images/banner1.jpg);
-     background-size: 100% 100%;
+     background-size: cover;
+     background-position: center;
      background-repeat: no-repeat;
      padding-bottom: 90px;
+}
 }
 .header {
      position: absolute;
